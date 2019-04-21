@@ -5,7 +5,7 @@ This page describes the toolchain used to build `dcgp.js`. First off an overview
 
 
 <p align="center">
-  <img alt="dcgp.js toolchain" width="770" height="362" src="https://user-images.githubusercontent.com/26207957/56466951-0a395400-6419-11e9-888e-94d1aa534766.png">
+  <img alt="dcgp.js toolchain" width="770" src="https://user-images.githubusercontent.com/26207957/56466951-0a395400-6419-11e9-888e-94d1aa534766.png">
 </p>
 
 ## Docker images
